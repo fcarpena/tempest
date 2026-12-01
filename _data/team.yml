@@ -62,11 +62,6 @@ current_research_assistants:
     photo: team-jewelle-lalunio.jpg
     bio: Welle is a PhD candidate at the University of the Philippines School of Economics. She earned her bachelor’s and master’s degrees from the same institution.
 
-  - name: Rainier Mora, MA
-    url: https://www.ateneo.edu/soss/economics/faculty
-    photo: team-rainier-mora.jpg
-    bio: Rainier is a Lecturer of Economics at the Ateneo de Manila University in the Philippines. He obtained his Masters in Economics from the Ateneo de Manila University.
-
   - name: Ma. Judy Ann Padillon, MA
     photo: team-judy-ann-padillon.jpg
     bio: Judy is a PhD candidate at the University of the Philippines School of Economics, where she also earned her master’s degree. Her fields of interest include labor and macroeconomics.
@@ -79,6 +74,11 @@ previous_research_assistants:
   - name: Carlos Harry de Taza, MA
     photo: team-harry-de-taza.jpg
     bio: Harry is a PhD student at the University of the Philippines School of Economics, where he also completed his bachelor’s. His research interests are on labor and monetary economics.
+
+  - name: Rainier Mora, MA
+    url: https://www.ateneo.edu/soss/economics/faculty
+    photo: team-rainier-mora.jpg
+    bio: Rainier is a Lecturer of Economics at the Ateneo de Manila University in the Philippines. He obtained his Masters in Economics from the Ateneo de Manila University.
 
   - name: John Vincent Serrano, MA
     photo: team-john-vincent-serrano.jpg
